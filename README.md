@@ -1,4 +1,3 @@
-
 # HackerRank 3rd Semester Portfolio
 
 ## About
@@ -27,16 +26,28 @@ This repository contains my C++ solutions to five HackerRank programming challen
 4. [Compare the Triplets](Compare-the-Triplets/solution.cpp)
 5. [Sparse Arrays](Sparse-Arrays/solution.cpp)
 
+## Repository
+
 ## Accepted Submissions
 
-All five solutions have passed HackerRank test cases.
+All five programming challenges were successfully solved and passed all HackerRank test cases.
 
-Screenshots of accepted submissions are included in the activity report.
+| No. | Problem              | Status   |
+| --- | -------------------- | -------- |
+| 1   | Diagonal Difference  | Accepted |
+| 2   | Dynamic Array        | Accepted |
+| 3   | Time Conversion      | Accepted |
+| 4   | Compare the Triplets | Accepted |
+| 5   | Sparse Arrays        | Accepted |
+
+Screenshots of all accepted submissions are included in the final activity report.
 
 ## HackerRank Skill Badges
 
-Badge screenshots will be added after achieving the required 3-star badge.
+### C++ – 3 Star Badge
 
-## Repository
+![C++ 3 Star Badge](cpp-3-star-badge.png)
+
+Achieved the required 3-star C++ skill badge on HackerRank.
 
 [HackerRank-3rdSem-Portfolio](https://github.com/roxanette/HackerRank-3rdSem-Portfolio)
